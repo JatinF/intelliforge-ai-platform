@@ -26,31 +26,11 @@ The default path is a CPU mock: a FastAPI gateway, tenant retrieval, a NumPy LoR
 
 An engineer asks why synthetic process `SYN-PROC-ETCH-01` is hot. The gateway copies the tenant from the token, retrieves that tenant's note, walks the equipment graph, and routes the case. The quality policy uses the LoRA head. The cost policy uses the zero head. Either remote policy stops before an HTTP call when its setting is absent. A diagnosis cites evidence and a recommended coolant flow, and it states that the setpoint was not applied.
 
-```mermaid
-flowchart TD
-  engineer["Engineer with a bearer token"] --> api["FastAPI /v1"]
-  api --> retrieval["Tenant documents and graph"]
-  retrieval --> router["Policy router"]
-  router --> local["Local baseline or LoRA head"]
-  local --> scipy["SciPy setpoint tool"]
-  scipy --> audit["Audit: evidence, model version, tokens, latency, cost"]
-  router --> slot["vLLM Qwen or grok-4.7 slot"]
-  slot --> halt["STOPPED, completion_claimed false"]
-```
+![IntelliForge: engineer request, tenant retrieval and graph walk, the policy router, local LoRA and baseline heads, the vLLM and commercial model slots, the SciPy tool and the audit record.](docs/diagrams/sketch-architecture.svg)
+
+![Investigation and apply states: running, completed, stopped, awaiting approval, and the approval outcomes.](docs/diagrams/sketch-run-states.svg)
 
 Applying a setpoint is a separate action.
-
-```mermaid
-stateDiagram-v2
-  [*] --> RUNNING
-  RUNNING --> COMPLETED: diagnosis checks pass
-  RUNNING --> STOPPED: head and document disagree, or the remote slot is unset
-  RUNNING --> AWAITING_APPROVAL: engineer requests apply
-  AWAITING_APPROVAL --> REJECTED: approver rejects
-  AWAITING_APPROVAL --> EXPIRED: approval is past expiry
-  AWAITING_APPROVAL --> UNVERIFIED: recomputed flow does not match
-  AWAITING_APPROVAL --> APPLIED: different approver and the tool reread matches
-```
 
 | Layer | What the demo runs | Adapter slot |
 | --- | --- | --- |

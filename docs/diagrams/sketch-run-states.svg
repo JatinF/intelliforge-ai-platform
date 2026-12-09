@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="586" viewBox="0 0 1400 586" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="Investigation and apply states">
+<title>Investigation and apply states</title>
+<rect x="0" y="0" width="1400" height="586" rx="14" fill="#fffdf8"/>
+<polygon points="534.3,116.6 865.6,116.3 865.1,184.6 533.2,185.1" fill="#d6e6fb"/>
+<path d="M533.9,117.1 Q700.2,115.7 866.6,118.7 M534.2,118.3 Q701.0,117.6 867.7,118.2 M865.8,113.6 Q865.3,149.0 864.2,184.5 M865.7,113.4 Q865.7,149.5 865.2,185.6 M866.2,184.5 Q700.7,185.8 535.1,185.0 M867.4,185.0 Q700.8,184.2 534.3,185.8 M535.1,186.9 Q536.1,151.1 535.5,115.2 M534.2,185.9 Q534.8,150.4 535.6,114.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="140.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">RUNNING</text>
+<text x="700.0" y="164.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">investigation</text>
+<polygon points="163.2,273.8 496.1,273.4 496.5,356.1 165.8,357.3" fill="#d5f0da"/>
+<path d="M163.4,274.1 Q330.1,271.2 496.8,273.5 M163.1,273.4 Q330.5,272.3 497.9,273.8 M493.9,271.5 Q495.0,315.1 494.3,358.7 M495.6,270.8 Q494.2,315.0 494.4,359.3 M495.4,357.7 Q329.7,359.0 163.9,357.7 M495.1,356.6 Q329.6,359.3 164.0,357.9 M164.4,357.6 Q163.8,314.6 165.2,271.7 M164.8,357.3 Q165.4,315.2 165.1,273.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="330.0" y="303.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">COMPLETED</text>
+<text x="330.0" y="328.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">diagnosis checks pass</text>
+<polygon points="535.1,273.6 865.7,271.3 866.6,358.0 536.5,358.1" fill="#fbd5d5"/>
+<path d="M532.6,273.4 Q699.1,271.0 865.6,272.2 M532.7,272.8 Q699.1,270.3 865.6,272.0 M864.0,273.5 Q865.1,315.5 865.3,357.6 M864.7,272.4 Q863.4,315.8 864.2,359.1 M866.0,356.0 Q699.3,354.2 532.7,356.4 M866.1,355.8 Q700.1,358.5 534.1,356.9 M535.1,360.1 Q534.9,316.8 535.8,273.4 M534.7,358.3 Q535.7,315.7 535.6,273.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="295.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">STOPPED</text>
+<text x="700.0" y="319.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">head and document disagree,</text>
+<text x="700.0" y="336.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">or remote slot unset</text>
+<polygon points="904.3,272.0 1236.2,275.1 1236.4,358.1 906.3,357.8" fill="#fdf0c4"/>
+<path d="M903.8,272.1 Q1069.9,270.9 1236.0,272.6 M904.5,274.1 Q1070.7,277.0 1237.0,274.1 M1234.4,268.7 Q1234.1,313.2 1234.3,357.7 M1235.9,270.0 Q1234.8,314.4 1235.0,358.7 M1236.2,357.5 Q1069.6,359.1 902.9,356.8 M1236.0,356.5 Q1069.5,357.8 903.0,357.9 M905.5,357.8 Q905.7,313.2 904.2,268.6 M905.7,357.7 Q906.0,314.0 905.7,270.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1070.0" y="303.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">AWAITING_APPROVAL</text>
+<text x="1070.0" y="328.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">engineer requests apply</text>
+<polygon points="57.4,445.1 347.5,442.9 350.9,529.2 58.1,530.4" fill="#fbd5d5"/>
+<path d="M57.0,444.2 Q204.5,442.8 351.9,444.4 M56.5,444.4 Q204.4,446.7 352.3,444.1 M349.2,444.4 Q349.0,487.9 348.8,531.4 M349.1,443.5 Q349.2,486.9 347.9,530.3 M348.3,528.6 Q201.8,529.7 55.3,528.8 M349.1,528.8 Q202.2,527.9 55.4,527.8 M58.6,529.7 Q59.2,487.0 58.1,444.3 M57.9,529.9 Q58.3,486.8 58.0,443.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="203.5" y="486.8" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">REJECTED</text>
+<polygon points="388.8,445.0 679.9,446.6 680.8,530.1 390.8,527.7" fill="#ececec"/>
+<path d="M387.5,444.1 Q535.2,441.9 682.9,444.8 M386.2,443.9 Q535.2,447.1 684.1,445.5 M680.4,443.5 Q681.2,488.0 680.8,532.5 M681.0,444.0 Q679.8,488.3 680.0,532.6 M680.7,528.3 Q533.6,526.9 386.6,528.2 M679.6,528.8 Q533.4,529.2 387.1,527.6 M388.0,532.2 Q388.0,488.0 389.6,443.9 M388.5,530.1 Q388.3,486.2 389.6,442.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="534.5" y="475.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">EXPIRED</text>
+<text x="534.5" y="500.0" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">past expiry</text>
+<polygon points="719.7,446.5 1012.3,443.9 1009.6,530.3 720.3,529.4" fill="#fbd5d5"/>
+<path d="M720.1,444.7 Q865.2,446.1 1010.3,445.8 M720.3,444.0 Q866.2,446.1 1012.0,443.9 M1011.1,444.0 Q1010.7,486.6 1010.5,529.2 M1010.4,442.2 Q1011.0,485.6 1010.3,529.0 M1012.8,528.2 Q865.8,529.0 718.8,527.9 M1011.2,528.1 Q864.5,528.3 717.7,529.2 M721.0,528.5 Q720.8,485.7 720.7,442.8 M720.7,529.2 Q721.4,486.3 720.0,443.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="865.5" y="467.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">UNVERIFIED</text>
+<text x="865.5" y="491.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">recomputed flow</text>
+<text x="865.5" y="508.3" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">does not match</text>
+<polygon points="1050.4,446.2 1342.8,445.4 1341.6,528.0 1049.2,527.2" fill="#d5f0da"/>
+<path d="M1050.2,444.1 Q1197.1,447.1 1344.0,445.6 M1051.1,444.4 Q1197.7,444.2 1344.4,444.4 M1341.5,445.3 Q1342.8,487.9 1343.0,530.5 M1343.0,443.8 Q1342.6,486.6 1341.7,529.3 M1343.2,528.7 Q1195.6,530.8 1047.9,528.1 M1343.7,527.6 Q1195.8,529.5 1047.9,528.2 M1051.6,531.3 Q1051.3,487.5 1051.5,443.6 M1050.6,532.0 Q1050.7,487.7 1050.2,443.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1196.5" y="467.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">APPLIED</text>
+<text x="1196.5" y="491.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">different approver ·</text>
+<text x="1196.5" y="508.3" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">tool reread matches</text>
+<path d="M607.6,192.6 Q524.1,228.9 441.2,266.3 M608.6,191.6 Q524.3,228.1 440.7,266.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M449.3,256.5 Q445.0,261.5 440.7,266.5 M449.2,256.0 Q444.8,260.9 440.2,265.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M453.3,266.9 Q447.0,266.5 440.7,266.2 M453.8,266.6 Q447.0,266.4 440.2,266.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.0,192.2 Q699.9,228.9 700.2,265.5 M699.7,191.6 Q700.0,229.0 699.7,266.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M694.6,254.8 Q697.3,260.4 700.0,266.0 M694.5,254.6 Q697.4,260.4 700.1,266.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M705.3,254.2 Q702.8,260.1 700.2,265.9 M705.2,254.0 Q702.5,260.1 699.8,266.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M792.1,191.8 Q875.7,228.9 959.4,266.1 M791.3,192.6 Q874.7,230.7 958.9,266.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M945.9,266.5 Q952.8,266.5 959.6,266.5 M946.1,266.3 Q952.9,266.1 959.7,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M950.6,256.2 Q955.1,261.0 959.7,265.8 M950.9,256.6 Q955.2,261.3 959.5,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="875.6" y="214.1" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">request apply</text>
+<path d="M898.0,348.5 Q626.7,402.7 355.3,456.5 M897.7,348.6 Q626.5,401.3 355.8,456.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M365.9,448.9 Q361.1,452.5 356.3,456.2 M366.6,449.1 Q361.2,452.8 355.8,456.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M369.0,459.9 Q362.4,458.2 355.9,456.5 M368.2,459.5 Q362.3,457.8 356.3,456.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M917.3,363.6 Q802.2,400.9 686.9,437.5 M918.2,364.4 Q802.3,399.8 687.3,438.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M696.7,429.0 Q691.9,433.2 687.1,437.5 M696.3,429.1 Q691.7,433.5 687.0,437.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.1,439.4 Q693.5,438.6 686.9,437.7 M700.0,440.1 Q693.3,439.1 686.7,438.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1011.9,363.7 Q967.9,401.0 923.3,437.4 M1012.3,363.9 Q967.3,400.5 923.3,438.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M929.0,425.7 Q926.2,431.6 923.4,437.5 M928.7,425.8 Q926.0,431.8 923.5,437.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M936.5,434.6 Q930.1,436.3 923.6,437.9 M936.2,434.3 Q929.8,436.3 923.5,438.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1106.0,364.1 Q1133.7,400.6 1161.0,437.5 M1105.7,363.7 Q1132.7,401.4 1160.4,438.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1149.3,431.4 Q1154.7,434.8 1160.1,438.1 M1149.0,431.9 Q1154.5,434.9 1160.1,437.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1158.4,425.4 Q1159.7,431.5 1160.9,437.7 M1157.8,425.1 Q1159.2,431.7 1160.7,438.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Investigation and apply states</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Reader, engineer, approver. Apply waits for a different approver, and the tool reread must match.</text>
+</svg>

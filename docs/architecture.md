@@ -6,18 +6,9 @@ IntelliForge is a reference platform for model routing, local adaptation, evalua
 
 ## What runs locally
 
-```mermaid
-flowchart TD
-  caller["Caller with a bearer token"] --> api["FastAPI gateway"]
-  api --> docs["Tenant document retrieval"]
-  docs --> links["Equipment graph walk"]
-  links --> route["Policy router"]
-  route --> head["Baseline head or NumPy LoRA head"]
-  head --> tool["SciPy coolant-flow tool"]
-  tool --> record["Audit record"]
-  route --> remote["Open-weight or commercial slot"]
-  remote --> halt["Stop with completion_claimed false"]
-```
+![IntelliForge: engineer request, tenant retrieval and graph walk, the policy router, local LoRA and baseline heads, the vLLM and commercial model slots, the SciPy tool and the audit record.](diagrams/sketch-architecture.svg)
+
+![Investigation and apply states: running, completed, stopped, awaiting approval, and the approval outcomes.](diagrams/sketch-run-states.svg)
 
 | Piece | Where it lives | What this repository does with it |
 | --- | --- | --- |
