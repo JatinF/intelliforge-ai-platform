@@ -44,13 +44,12 @@
 <path d="M792.1,191.8 Q875.7,228.9 959.4,266.1 M791.3,192.6 Q874.7,230.7 958.9,266.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M945.9,266.5 Q952.8,266.5 959.6,266.5 M946.1,266.3 Q952.9,266.1 959.7,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M950.6,256.2 Q955.1,261.0 959.7,265.8 M950.9,256.6 Q955.2,261.3 959.5,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="875.6" y="214.1" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">request apply</text>
-<path d="M898.0,348.5 Q626.7,402.7 355.3,456.5 M897.7,348.6 Q626.5,401.3 355.8,456.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M365.9,448.9 Q361.1,452.5 356.3,456.2 M366.6,449.1 Q361.2,452.8 355.8,456.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M369.0,459.9 Q362.4,458.2 355.9,456.5 M368.2,459.5 Q362.3,457.8 356.3,456.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M917.3,363.6 Q802.2,400.9 686.9,437.5 M918.2,364.4 Q802.3,399.8 687.3,438.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M696.7,429.0 Q691.9,433.2 687.1,437.5 M696.3,429.1 Q691.7,433.5 687.0,437.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M700.1,439.4 Q693.5,438.6 686.9,437.7 M700.0,440.1 Q693.3,439.1 686.7,438.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M923.0,363.3 Q626.7,400.7 330.3,437.9 M922.7,363.4 Q626.6,399.3 330.8,437.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M341.5,431.0 Q336.4,434.2 331.3,437.5 M342.1,431.2 Q336.5,434.5 330.8,437.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M343.8,442.1 Q337.3,440.0 330.9,437.8 M342.9,441.7 Q337.1,439.6 331.3,437.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M922.7,363.6 Q792.5,401.0 662.0,437.5 M923.6,364.4 Q792.6,399.8 662.4,438.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M672.1,429.3 Q667.1,433.4 662.2,437.5 M671.7,429.5 Q666.9,433.6 662.1,437.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M675.2,439.8 Q668.6,438.8 662.0,437.7 M675.0,440.5 Q668.4,439.3 661.8,438.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1011.9,363.7 Q967.9,401.0 923.3,437.4 M1012.3,363.9 Q967.3,400.5 923.3,438.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M929.0,425.7 Q926.2,431.6 923.4,437.5 M928.7,425.8 Q926.0,431.8 923.5,437.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M936.5,434.6 Q930.1,436.3 923.6,437.9 M936.2,434.3 Q929.8,436.3 923.5,438.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -59,4 +58,5 @@
 <path d="M1158.4,425.4 Q1159.7,431.5 1160.9,437.7 M1157.8,425.1 Q1159.2,431.7 1160.7,438.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Investigation and apply states</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Reader, engineer, approver. Apply waits for a different approver, and the tool reread must match.</text>
+<text x="875.6" y="214.1" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">request apply</text>
 </svg>
