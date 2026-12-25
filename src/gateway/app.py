@@ -6,8 +6,8 @@ from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, ConfigDict
 
 from gateway import __version__
-from governance.auth import PlatformStore
 from gateway.investigate import decide_approval, investigate
+from governance.auth import PlatformStore
 from serving.openai_compat import register_chat_routes
 
 

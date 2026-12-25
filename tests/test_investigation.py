@@ -4,8 +4,8 @@ import httpx
 from fastapi.testclient import TestClient
 
 from gateway.app import create_app
-from governance.auth import PlatformStore
 from gateway.investigate import investigate
+from governance.auth import PlatformStore
 from knowledge.store import load_cases, retrieve
 from serving.local_lora import train_and_compare
 

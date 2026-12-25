@@ -18,14 +18,21 @@ if str(ROOT) not in sys.path:
 if str(ROOT / "src") not in sys.path:
     sys.path.insert(0, str(ROOT / "src"))
 
+import numpy as np
+
 from benchmarks.analyze_results import percentile, render_markdown
 from evaluation.tracking import write_run
-from governance.auth import PlatformStore
 from gateway.investigate import investigate
+from governance.auth import PlatformStore
+from serving.cost import (
+    GROK_INPUT_USD_PER_1M,
+    GROK_OUTPUT_USD_PER_1M,
+    GROK_PRICE_SOURCE,
+    LOCAL_MOCK_USD_PER_1K,
+    PRICE_AS_OF,
+)
 from serving.local_lora import load_adapter
-from serving.cost import GROK_INPUT_USD_PER_1M, GROK_OUTPUT_USD_PER_1M, GROK_PRICE_SOURCE, LOCAL_MOCK_USD_PER_1K, PRICE_AS_OF
 from serving.quantize import adapter_reconstruction_error
-import numpy as np
 
 
 def machine_spec() -> str:

@@ -10,9 +10,9 @@ import time
 
 from governance.auth import can_decide, can_diagnose, can_request_apply
 from knowledge.store import load_cases, load_documents, load_edges, retrieve, walk
-from serving.local_lora import load_adapter, predict_label
 from routing.policy import choose_route
 from serving.cost import estimate_local_cost, whitespace_tokens
+from serving.local_lora import load_adapter, predict_label
 from simulation.setpoint import recommend_flow
 
 
@@ -44,7 +44,7 @@ def _local_decision(case: dict, route: dict, adapter: dict, documents: list[dict
     predicted = predict_label(case["readings"], adapter, route["route_id"])
     tool = recommend_flow(case["readings"]["temperature_c"], case["readings"]["target_temperature_c"])
     supported = top is not None and top["fault_class"] == predicted
-    evidence_ids = [top["id"]] if supported else []
+    evidence_ids = [top["id"]] if top is not None and supported else []
     if supported:
         status = "COMPLETED"
         completion_claimed = True

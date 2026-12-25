@@ -12,8 +12,8 @@ import re
 from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, ConfigDict
 
-from governance.auth import PlatformStore
 from gateway.investigate import investigate
+from governance.auth import PlatformStore
 from serving.cost import whitespace_tokens
 from serving.preflight import assess_qwen_load, read_available_bytes
 from serving.remote import QWEN_MODEL

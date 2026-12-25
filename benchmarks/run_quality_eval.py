@@ -14,8 +14,8 @@ if str(ROOT / "src") not in sys.path:
     sys.path.insert(0, str(ROOT / "src"))
 
 from evaluation.score import score_case, summarize
-from governance.auth import PlatformStore
 from gateway.investigate import investigate
+from governance.auth import PlatformStore
 from knowledge.store import load_cases
 from serving.local_lora import save_adapter, train_and_compare
 
